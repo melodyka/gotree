@@ -2,7 +2,6 @@ package main
 
 import (
 	"fmt"
-	"log"
 	"net"
 	"os"
 	"sync"
@@ -60,9 +59,9 @@ type namePrinter struct {
 }
 
 func (n *namePrinter) Task(goid int) {
-	log.Printf("goroutineID:%d，打印名字为：%s\n", goid, n.name)
-	/*fast(n.name)
-	
+	//log.Printf("goroutineID:%d，打印名字为：%s\n", goid, n.name)
+	fast(n.name)
+	/*
 		pinger, err := ping.NewPinger(n.name)
 		if err != nil {
 			panic(err)
